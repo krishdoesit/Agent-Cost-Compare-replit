@@ -1,0 +1,336 @@
+Core psychology: what triggers enterprise buyers
+
+There are 3 primary triggers:
+
+Money savings → CFO trigger
+
+Speed & operational efficiency → Operations trigger
+
+Real-time ERP visibility → Executive trigger
+
+Your calculator must show all 3.
+
+Not just money.
+
+Name of tool (important for SEO and conversion)
+
+Use this exact title:
+
+Packing Slip Automation ROI Calculator
+
+Subtitle:
+
+See how much time, cost, and operational delay you eliminate with AI-powered receiving automation
+
+SEO keywords included naturally:
+
+packing slip automation
+
+receiving automation
+
+ERP automation ROI
+
+warehouse automation ROI
+
+Inputs section (user fills this)
+Required inputs (simple)
+
+1. Packing slips processed
+
+Field label:
+Packing slips processed
+
+Options:
+
+per month
+
+per year
+
+2. Average manual processing time per packing slip
+
+Label:
+Average time to process one packing slip manually (minutes)
+
+Default value:
+7 minutes
+
+Industry realistic range:
+5–10 minutes
+
+3. Average hourly wage of receiving clerk
+
+Label:
+Average hourly wage of employee processing packing slips
+
+Default value:
+$25/hour (North America average realistic)
+
+Optional advanced input:
+
+4. Number of employees processing receiving
+
+Default: 1
+
+System constants (fixed, hidden from user)
+
+AI processing time:
+30 seconds per packing slip
+
+This is your competitive advantage.
+
+Calculations logic (exact formulas)
+
+Let:
+
+packing_slips_per_year =
+IF monthly selected → monthly × 12
+ELSE yearly value
+
+manual_time_minutes = user input
+manual_time_hours = manual_time_minutes / 60
+
+manual_cost_per_slip =
+manual_time_hours × hourly_wage
+
+manual_annual_cost =
+manual_cost_per_slip × packing_slips_per_year
+
+AI cost model (simplified for calculator)
+
+AI time per slip:
+0.5 minutes
+
+AI labor cost per slip:
+(hourly_wage × 0.5) / 60
+
+AI annual labor cost =
+AI cost per slip × packing_slips_per_year
+
+Annual savings:
+
+annual_savings =
+manual_annual_cost − ai_annual_cost
+
+Time saved:
+
+manual_total_hours =
+packing_slips_per_year × manual_time_hours
+
+ai_total_hours =
+packing_slips_per_year × (0.5 / 60)
+
+time_saved_hours =
+manual_total_hours − ai_total_hours
+
+Display section (THIS is most important visually)
+
+Show large, bold metrics:
+
+You are currently spending
+
+$XX,XXX per year on manual packing slip processing
+
+With AI Receiving Agent
+
+$X,XXX per year
+
+You save
+
+$XX,XXX per year
+XX% cost reduction
+
+XXX hours saved per year
+
+Equivalent to XX full work weeks saved
+
+CRITICAL: Show operational speed impact (VERY important)
+
+Add this section:
+
+Processing speed improvement
+
+Manual processing delay:
+Typically 4–24 hours before ERP is updated
+
+With AI Receiving Agent:
+Packing slips processed in 30 seconds
+ERP updated instantly
+
+This enables:
+
+• Real-time inventory visibility
+• Faster production decisions
+• Reduced inventory errors
+• No backlog or processing delays
+
+This directly addresses Okuma-type clients.
+
+Multi-year projections (very powerful psychologically)
+
+Show:
+
+Period	Cost Manual	Cost AI	Savings
+Monthly	$X	$X	$X
+Yearly	$X	$X	$X
+3 Years	$X	$X	$X
+5 Years	$X	$X	$X
+
+5-year numbers look very large and trigger action.
+
+Real-time updates (important)
+
+Results update instantly as user types.
+
+No submit button required.
+
+This increases engagement.
+
+Add efficiency impact section (VERY important)
+
+Not just money.
+
+Add:
+
+Operational efficiency impact
+
+With AI Receiving Agent:
+
+• Packing slips processed instantly (30 seconds vs 5–10 minutes)
+• No backlog accumulation
+• ERP always up to date
+• Inventory always accurate
+• Faster warehouse operations
+• Reduced production delays
+
+This resonates strongly with operations leaders.
+
+Add conversion trigger at bottom
+
+Headline:
+
+See this impact in your own environment
+
+Button:
+
+Schedule Live Demo
+
+Secondary text:
+
+Most customers complete integration in 1–3 days.
+
+Lead capture optimization (optional but powerful)
+
+After showing results:
+
+Prompt:
+
+Email yourself this ROI report
+
+Enter email field
+
+This generates leads.
+
+Defaults to use (IMPORTANT)
+
+If user enters nothing:
+
+Packing slips/month: 500
+Manual time: 7 minutes
+Hourly wage: $25
+
+These are realistic industry averages.
+
+Development spec prompt for Lovable (use this exactly)
+
+Paste this into Lovable:
+
+Create a real-time interactive ROI Calculator for Packing Slip Automation.
+
+Title:
+Packing Slip Automation ROI Calculator
+
+Inputs:
+
+Packing slips processed
+Number input
+Dropdown: per month / per year
+Default: 500 per month
+
+Manual processing time per packing slip (minutes)
+Number input
+Default: 7
+
+Hourly wage ($)
+Number input
+Default: 25
+
+Constants:
+
+AI processing time: 0.5 minutes per packing slip
+
+Calculations:
+
+Convert inputs to yearly values.
+
+Manual annual cost =
+packing slips per year × (manual minutes / 60) × hourly wage
+
+AI annual cost =
+packing slips per year × (0.5 / 60) × hourly wage
+
+Savings =
+manual cost − AI cost
+
+Time saved =
+manual hours − AI hours
+
+Display results live as user types.
+
+Display sections:
+
+• Annual manual cost
+• Annual AI cost
+• Annual savings
+• Percentage savings
+• Hours saved per year
+• Equivalent work weeks saved
+
+Display projections:
+
+Monthly, Yearly, 3 Years, 5 Years
+
+Add operational impact section:
+
+"Packing slips processed in 30 seconds instead of several minutes. ERP updated instantly."
+
+Add CTA button:
+
+Schedule Demo
+
+Make layout clean, modern, enterprise style.
+
+Expected real impact
+
+This calculator can increase leads by 3–10x.
+
+Because buyers see their own numbers.
+
+It makes pain real.
+
+Final important insight (truth)
+
+Many enterprise buyers care MORE about:
+
+Speed
+
+ERP accuracy
+
+No delays
+
+than labor cost.
+
+Your calculator must emphasize BOTH:
+
+Cost savings + operational speed.
+
+This combination converts best.
